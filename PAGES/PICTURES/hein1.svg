@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Heinrich Technology icon mark</title>
+<desc>Standalone hexagon and H monogram with gold data-node accent.</desc>
+
+<polygon points="170,100 135,39.38 65,39.38 30,100 65,160.62 135,160.62"
+  fill="none" stroke="#12181F" stroke-width="3"/>
+
+<rect x="85" y="62" width="11" height="76" fill="#12181F"/>
+<rect x="115" y="62" width="11" height="76" fill="#12181F"/>
+<rect x="94" y="96" width="23" height="9" fill="#12181F"/>
+
+<circle cx="120.5" cy="62" r="7" fill="#B8964F"/>
+</svg>

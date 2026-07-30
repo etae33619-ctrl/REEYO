@@ -1,0 +1,254 @@
+/* ============================================
+   HOME PAGE STYLES — matches template mockup
+   Palette: cream bg, navy, mustard-olive accent
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root{
+  --cream:      #f3efe2;
+  --cream-dark: #e9e2cc;
+  --navy:       #16233b;
+  --navy-soft:  #1e2f4d;
+  --mustard:    #c9c04a;
+  --mustard-dk: #a89c2e;
+  --text-dark:  #16233b;
+  --text-light: #f3efe2;
+  --text-muted: #7d8598;
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', Arial, sans-serif;
+}
+
+/* ==========================================================================
+   HIDE SCROLLBAR WHILE KEEPING PAGE SCROLLABLE
+   ========================================================================== */
+
+/* Hide scrollbar for Chrome, Safari, Edge, and Opera */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Hide scrollbar for Firefox, IE, and legacy Edge */
+html,
+body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  overflow-y: scroll;     /* Retains vertical scrolling behavior */
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+body{
+  background: var(--cream);
+  color: var(--text-dark);
+  font-family: var(--sans);
+  line-height: 1.5;
+}
+
+a{ text-decoration:none; color:inherit; }
+ul{ list-style:none; }
+img{ display:block; max-width:100%; }
+
+/* ---------------- HEADER ---------------- */
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 18px 48px;
+  background: var(--cream);
+  border-bottom: 1px solid rgba(22,35,59,0.08);
+}
+
+a.logo{ display:flex; align-items:center; }
+img.logo{ height:68px; width:auto; }
+
+header nav ul{
+  display:flex;
+  gap:36px;
+}
+header nav a{
+  font-size:15px;
+  font-weight:600;
+  color: var(--navy);
+  position:relative;
+  padding-bottom:4px;
+  transition: color .2s ease;
+}
+header nav a:hover{ color: var(--mustard-dk); }
+
+.btn-cta{
+  background: var(--mustard);
+  color: var(--navy);
+  font-weight:700;
+  font-size:14px;
+  padding:11px 22px;
+  border-radius:2px;
+  letter-spacing:0.02em;
+  transition: background .2s ease, transform .2s ease;
+}
+.btn-cta:hover{
+  background: var(--mustard-dk);
+  transform: translateY(-1px);
+}
+
+/* ---------------- HERO ---------------- */
+.hero{
+  background: var(--navy);
+  color: var(--text-light);
+  padding: 90px 48px;
+  text-align:center;
+}
+
+.hero h1{
+  font-family: var(--serif);
+  font-weight:800;
+  font-size: 42px;
+  line-height:1.35;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* highlight [Your Name] style span if you wrap it, e.g. <span class="accent">Your Name</span> */
+.hero h1 .accent,
+.hero h1 strong{
+  color: var(--mustard);
+  font-style: italic;
+}
+
+.hero-actions{
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  margin-top: 40px;
+}
+
+.btn-primary{
+  background: var(--mustard);
+  color: var(--navy);
+  font-weight:700;
+  font-size:14px;
+  letter-spacing:0.03em;
+  padding: 14px 30px;
+  border-radius:2px;
+  transition: background .2s ease, transform .2s ease;
+}
+.btn-primary:hover{
+  background: var(--mustard-dk);
+  transform: translateY(-2px);
+}
+
+.btn-secondary{
+  border: 1.5px solid var(--text-light);
+  color: var(--text-light);
+  font-weight:700;
+  font-size:14px;
+  letter-spacing:0.03em;
+  padding: 14px 30px;
+  border-radius:2px;
+  background: transparent;
+  transition: background .2s ease, transform .2s ease;
+}
+.btn-secondary:hover{
+  background: rgba(243,239,226,0.1);
+  transform: translateY(-2px);
+}
+
+/* ---------------- FEATURED WORKS ---------------- */
+.featured-works{
+  background: var(--cream);
+  padding: 70px 48px 90px;
+}
+
+.featured-works h2{
+  font-family: var(--serif);
+  font-weight:800;
+  font-size: 30px;
+  text-align:center;
+  color: var(--navy);
+  margin-bottom: 44px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.works-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-card{
+  background: var(--cream-dark);
+  border-radius: 4px;
+  overflow:hidden;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.project-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(22,35,59,0.18);
+}
+
+.project-card img{
+  width:100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  /* alternate navy/mustard tint backgrounds if using placeholder icons instead of photos */
+  background: var(--navy);
+}
+
+/* Alternate card image backgrounds to mimic the navy/mustard checker pattern */
+.project-card:nth-child(4n+1) img{ background: var(--navy); }
+.project-card:nth-child(4n+2) img{ background: var(--mustard); }
+.project-card:nth-child(4n+3) img{ background: var(--cream-dark); border:1px solid var(--navy); }
+.project-card:nth-child(4n+4) img{ background: var(--navy-soft); }
+
+.project-card h3{
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight:700;
+  color: var(--navy);
+  padding: 14px 16px 2px;
+  text-transform: uppercase;
+  letter-spacing:0.02em;
+}
+
+.project-card p{
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 0 16px 16px;
+}
+
+/* ---------------- FOOTER ---------------- */
+footer{
+  background: var(--navy);
+  color: var(--cream);
+  text-align:center;
+  padding: 22px 20px;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1000px){
+  .works-grid{ grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 780px){
+  header{ flex-wrap:wrap; gap:16px; padding: 16px 24px; }
+  header nav ul{ gap:20px; flex-wrap:wrap; justify-content:center; }
+  .hero{ padding: 60px 24px; }
+  .hero h1{ font-size: 30px; }
+  .hero-actions{ flex-direction:column; align-items:center; }
+  .works-grid{ grid-template-columns: repeat(2, 1fr); gap:18px; }
+  .featured-works{ padding: 50px 24px 60px; }
+}
+
+@media (max-width: 480px){
+  .works-grid{ grid-template-columns: 1fr; }
+  .hero h1{ font-size: 26px; }
+}

@@ -1,0 +1,107 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3ea6ff" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#3ea6ff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#3ea6ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f1c"/>
+      <stop offset="100%" stop-color="#050710"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2d675"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050710" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050710" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <g opacity="0.8">
+    <circle cx="217.5" cy="285.8" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="740.0" cy="319.4" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="387.4" cy="166.0" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="139.2" cy="469.4" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="583.1" cy="140.1" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="468.0" cy="341.9" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="692.9" cy="153.4" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="265.7" cy="112.4" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="464.6" cy="435.7" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="568.9" cy="91.4" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="307.9" cy="63.7" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="155.9" cy="246.9" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="150.4" cy="149.1" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="215.0" cy="215.9" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="656.1" cy="133.6" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<circle cx="481.4" cy="206.0" r="1.6" fill="#3ea6ff" opacity="0.55"/>
+<line x1="217.5" y1="285.8" x2="155.9" y2="246.9" stroke="#3ea6ff" stroke-width="0.5" opacity="0.17"/>
+<line x1="217.5" y1="285.8" x2="215.0" y2="215.9" stroke="#3ea6ff" stroke-width="0.5" opacity="0.18"/>
+<line x1="387.4" y1="166.0" x2="265.7" y2="112.4" stroke="#3ea6ff" stroke-width="0.5" opacity="0.02"/>
+<line x1="387.4" y1="166.0" x2="307.9" y2="63.7" stroke="#3ea6ff" stroke-width="0.5" opacity="0.03"/>
+<line x1="387.4" y1="166.0" x2="481.4" y2="206.0" stroke="#3ea6ff" stroke-width="0.5" opacity="0.09"/>
+<line x1="583.1" y1="140.1" x2="692.9" y2="153.4" stroke="#3ea6ff" stroke-width="0.5" opacity="0.07"/>
+<line x1="583.1" y1="140.1" x2="568.9" y2="91.4" stroke="#3ea6ff" stroke-width="0.5" opacity="0.22"/>
+<line x1="583.1" y1="140.1" x2="656.1" y2="133.6" stroke="#3ea6ff" stroke-width="0.5" opacity="0.17"/>
+<line x1="583.1" y1="140.1" x2="481.4" y2="206.0" stroke="#3ea6ff" stroke-width="0.5" opacity="0.05"/>
+<line x1="468.0" y1="341.9" x2="464.6" y2="435.7" stroke="#3ea6ff" stroke-width="0.5" opacity="0.12"/>
+<line x1="468.0" y1="341.9" x2="481.4" y2="206.0" stroke="#3ea6ff" stroke-width="0.5" opacity="0.01"/>
+<line x1="692.9" y1="153.4" x2="568.9" y2="91.4" stroke="#3ea6ff" stroke-width="0.5" opacity="0.00"/>
+<line x1="692.9" y1="153.4" x2="656.1" y2="133.6" stroke="#3ea6ff" stroke-width="0.5" opacity="0.25"/>
+<line x1="265.7" y1="112.4" x2="307.9" y2="63.7" stroke="#3ea6ff" stroke-width="0.5" opacity="0.19"/>
+<line x1="265.7" y1="112.4" x2="150.4" y2="149.1" stroke="#3ea6ff" stroke-width="0.5" opacity="0.05"/>
+<line x1="265.7" y1="112.4" x2="215.0" y2="215.9" stroke="#3ea6ff" stroke-width="0.5" opacity="0.06"/>
+<line x1="568.9" y1="91.4" x2="656.1" y2="133.6" stroke="#3ea6ff" stroke-width="0.5" opacity="0.11"/>
+<line x1="155.9" y1="246.9" x2="150.4" y2="149.1" stroke="#3ea6ff" stroke-width="0.5" opacity="0.10"/>
+<line x1="155.9" y1="246.9" x2="215.0" y2="215.9" stroke="#3ea6ff" stroke-width="0.5" opacity="0.18"/>
+<line x1="150.4" y1="149.1" x2="215.0" y2="215.9" stroke="#3ea6ff" stroke-width="0.5" opacity="0.12"/>
+  </g>
+
+  <!-- corner frame accents -->
+  <path d="M 24 24 L 24 64 M 24 24 L 64 24" stroke="#d4af37" stroke-width="2" opacity="0.6"/>
+  <path d="M 776 476 L 776 436 M 776 476 L 736 476" stroke="#d4af37" stroke-width="2" opacity="0.6"/>
+
+  <!-- main icon scene -->
+  <g transform="translate(400,205)">
+    
+  <g stroke="#3ea6ff" stroke-width="1" fill="none" opacity="0.5">
+    <circle cx="-90" cy="-10" r="55"/>
+  </g>
+  <g fill="#f2d675">
+    <circle cx="-70" cy="-30" r="4"/>
+    <circle cx="-20" cy="-40" r="4"/>
+    <circle cx="30" cy="-25" r="4"/>
+    <circle cx="70" cy="0" r="4"/>
+    <circle cx="-50" cy="10" r="4"/>
+    <circle cx="0" cy="20" r="4"/>
+    <circle cx="55" cy="35" r="4"/>
+    <circle cx="-80" cy="35" r="4"/>
+    <circle cx="10" cy="-5" r="5" fill="#d4af37"/>
+  </g>
+  <g stroke="#f2d675" stroke-width="1" opacity="0.6">
+    <line x1="-70" y1="-30" x2="10" y2="-5"/>
+    <line x1="-20" y1="-40" x2="10" y2="-5"/>
+    <line x1="30" y1="-25" x2="10" y2="-5"/>
+    <line x1="70" y1="0" x2="10" y2="-5"/>
+    <line x1="-50" y1="10" x2="10" y2="-5"/>
+    <line x1="0" y1="20" x2="10" y2="-5"/>
+    <line x1="55" y1="35" x2="10" y2="-5"/>
+    <line x1="-80" y1="35" x2="10" y2="-5"/>
+  </g>
+  <path d="M -95 55 L -60 30 L -20 42 L 25 5 L 70 -30" fill="none" stroke="#3ea6ff" stroke-width="2" opacity="0.8"/>
+
+  </g>
+
+  <!-- caption panel -->
+  <rect x="0" y="380" width="800" height="120" fill="url(#capGrad)"/>
+  <rect x="40" y="404" width="34" height="3" fill="url(#goldGrad)"/>
+  <text x="40" y="396" font-family="Arial, sans-serif" font-size="12" letter-spacing="3"
+        fill="#d4af37" opacity="0.85">MACHINE LEARNING</text>
+  <text x="40" y="440" font-family="Georgia, 'Times New Roman', serif" font-size="30"
+        font-weight="bold" fill="#f5f5f0">Predictive Analytics Engine</text>
+  <text x="40" y="466" font-family="Arial, sans-serif" font-size="14" fill="#b9b9c2">Forecasting model trained on multi-year operational data</text>
+</svg>

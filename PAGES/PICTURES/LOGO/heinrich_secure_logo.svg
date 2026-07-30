@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2d675"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="#0a0a0e"/>
+
+  
+    <!-- outer ring -->
+    <circle cx="200" cy="150" r="95" fill="none" stroke="url(#ringGrad)" stroke-width="2.5"/>
+
+    <!-- two pillar columns -->
+    <g>
+      <rect x="163" y="140" width="16" height="78" rx="2" fill="url(#goldGrad)"/>
+      <rect x="221" y="140" width="16" height="78" rx="2" fill="url(#goldGrad)"/>
+      <rect x="155" y="212" width="32" height="8" rx="1" fill="url(#goldGrad)"/>
+      <rect x="213" y="212" width="32" height="8" rx="1" fill="url(#goldGrad)"/>
+      <!-- bar-chart step details on the pillars -->
+      <rect x="165" y="150" width="4" height="20" fill="#0a0a0e"/>
+      <rect x="165" y="178" width="4" height="14" fill="#0a0a0e"/>
+      <rect x="223" y="158" width="4" height="16" fill="#0a0a0e"/>
+      <rect x="223" y="188" width="4" height="10" fill="#0a0a0e"/>
+    </g>
+
+    <!-- ribbon / ascending arrow -->
+    <path d="M 130 205 C 150 175, 160 150, 175 130 C 190 110, 210 95, 245 78"
+          fill="none" stroke="url(#goldGrad)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 222 78 L 250 74 L 250 102 Z" fill="url(#goldGrad)"/>
+
+    <!-- icon glyph -->
+    
+    <g transform="translate(200,150)">
+      <rect x="-14" y="-2" width="28" height="24" rx="3" fill="none" stroke="#f2d675" stroke-width="3"/>
+      <path d="M -9 -2 L -9 -12 C -9 -22, 9 -22, 9 -12 L 9 -2" fill="none" stroke="#f2d675" stroke-width="3"/>
+      <circle cx="0" cy="9" r="3" fill="#f2d675"/>
+      <rect x="-1.5" y="9" width="3" height="8" fill="#f2d675"/>
+    </g>
+
+    
+
+  <line x1="80" y1="380" x2="320" y2="380" stroke="#d4af37" stroke-opacity="0.5" stroke-width="1"/>
+
+  <text x="200" y="420" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="30" letter-spacing="6" fill="#f2d675" font-weight="bold">HEINRICH</text>
+  <text x="200" y="458" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="34" letter-spacing="5" fill="url(#goldGrad)" font-weight="bold">SECURE</text>
+  <text x="200" y="480" text-anchor="middle" font-family="Arial, sans-serif"
+        font-size="11" letter-spacing="2.5" fill="#d4af37" fill-opacity="0.85">CYBERSECURITY SOLUTIONS</text>
+</svg>
